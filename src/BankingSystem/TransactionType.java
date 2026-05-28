@@ -1,0 +1,6 @@
+package BankingSystem.core;
+
+public enum TransactionType {
+    DEPOSIT, WITHDRAWAL, TRANSFER_IN, TRANSFER_OUT,
+    FEE, INTEREST, CARD_PAYMENT, LOAN_DISBURSEMENT, LOAN_REPAYMENT
+}
